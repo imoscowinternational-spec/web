@@ -1,0 +1,23 @@
+<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <linearGradient y2="0.02319" x2="0.97784" y1="0.89808" x1="0.12054" id="paint0_linear_3656_45">
+   <stop stop-color="#00EF12"/>
+   <stop stop-color="#00FFE9" offset="0.9987"/>
+  </linearGradient>
+  <linearGradient y2="0.33021" x2="0.67703" y1="1.2051" x1="-0.18028" id="paint1_linear_3656_45">
+   <stop stop-color="#00EF12"/>
+   <stop stop-color="#00FFE9" offset="0.9987"/>
+  </linearGradient>
+ </defs>
+ <g>
+  <title>background</title>
+  <rect fill="none" id="canvas_background" height="102" width="102" y="-1" x="-1"/>
+ </g>
+ <g>
+  <title>Layer 1</title>
+  <path id="svg_1" fill="#333333" d="m90.0007,24.01868l-19.6024,0l0,49.99722l19.6024,0l0,-49.99722z"/>
+  <path id="svg_2" fill="#333333" d="m58.8016,24.01868l-19.6023,0l0,45.48942l19.6023,0l0,-45.48942z"/>
+  <path id="svg_3" fill="url(#paint0_linear_3656_45)" d="m8,74.8202l0,-19.6024c17.2082,0 31.1992,-13.9909 31.1992,-31.19912l19.6023,0c0,28.00072 -22.7821,50.80152 -50.8015,50.80152z"/>
+  <path id="svg_4" fill="url(#paint1_linear_3656_45)" d="m39.1993,74.8202l0,-19.6024c17.2081,0 31.1991,-13.9909 31.1991,-31.19912l19.6024,0c0,28.00072 -22.7821,50.80152 -50.8015,50.80152z"/>
+ </g>
+</svg>

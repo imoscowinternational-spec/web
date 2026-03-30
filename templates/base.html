@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
+    
+    <!-- Подключение кастомных шрифтов -->
+    <style>
+        /* Основной шрифт для текста */
+        @font-face {
+            font-family: 'MyFont';
+            src: url('/static/fonts/MyFont.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        /* Шрифт для цифр */
+        @font-face {
+            font-family: 'NumberFont';
+            src: url('/static/fonts/NumberFont.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        /* Базовые стили для всех страниц */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'MyFont';
+        }
+        
+        /* Класс для цифр - применяется только к числам */
+        .number-font {
+            font-family: 'NumberFont';
+        }
+        
+        /* Универсальные классы для черной обводки текста */
+        .text-stroke {
+            text-shadow: 
+                -1px -1px 0 #000,
+                1px -1px 0 #000,
+                -1px 1px 0 #000,
+                1px 1px 0 #000;
+        }
+        
+        /* Тонкая обводка */
+        .text-stroke-thin {
+            text-shadow: 
+                -0.5px -0.5px 0 #000,
+                0.5px -0.5px 0 #000,
+                -0.5px 0.5px 0 #000,
+                0.5px 0.5px 0 #000;
+        }
+        
+        /* Жирная обводка */
+        .text-stroke-bold {
+            text-shadow: 
+                -2px -2px 0 #000,
+                2px -2px 0 #000,
+                -2px 2px 0 #000,
+                2px 2px 0 #000;
+        }
+    </style>
+    
+    <!-- Font Awesome для иконок -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    {% block extra_head %}{% endblock %}
+    <title>{% block title %}KPI Dashboard{% endblock %}</title>
+</head>
+<body>
+    {% block content %}{% endblock %}
+    
+    {% block scripts %}{% endblock %}
+</body>
+</html>

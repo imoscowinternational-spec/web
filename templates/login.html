@@ -1,0 +1,115 @@
+{% extends "base.html" %}
+
+{% block title %}Вход в админ панель{% endblock %}
+
+{% block extra_head %}
+<style>
+    :root {
+        --primary-green: #71F392;
+        --dark-green: #5CD182;
+        --light-green: #E8F9EE;
+        --dark-blue: #051E2B;
+    }
+
+    body {
+        background: linear-gradient(135deg, #f8fff9 0%, #e8f9ee 100%);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .login-container {
+        background: white;
+        padding: 40px;
+        border-radius: 25px;
+        box-shadow: 0 15px 40px rgba(5, 30, 43, 0.1);
+        border: 3px solid var(--dark-blue);
+        width: 100%;
+        max-width: 400px;
+        text-align: center;
+    }
+
+    h1 {
+        color: var(--dark-blue);
+        margin-bottom: 30px;
+        font-size: 2em;
+    }
+
+    .input-group {
+        margin-bottom: 20px;
+        text-align: left;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 8px;
+        color: var(--dark-blue);
+        font-weight: 600;
+    }
+
+    input {
+        width: 100%;
+        padding: 12px;
+        border: 2px solid var(--dark-blue);
+        border-radius: 12px;
+        font-size: 1em;
+        font-family: 'MyCustomFont', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        transition: all 0.3s;
+    }
+
+    input:focus {
+        outline: none;
+        border-color: var(--primary-green);
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        background: var(--dark-blue);
+        color: white;
+        border: none;
+        border-radius: 12px;
+        font-size: 1em;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s;
+        font-family: 'MyCustomFont', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    button:hover {
+        background: var(--primary-green);
+        transform: translateY(-2px);
+        color: var(--dark-blue);
+    }
+
+    .back-link {
+        display: inline-block;
+        margin-top: 20px;
+        color: var(--dark-blue);
+        text-decoration: none;
+    }
+
+    .back-link:hover {
+        color: var(--primary-green);
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+    <div class="login-container">
+        <h1>Вход в админ панель</h1>
+        <form method="POST">
+            <div class="input-group">
+                <label>Логин</label>
+                <input type="text" name="username" required>
+            </div>
+            <div class="input-group">
+                <label>Пароль</label>
+                <input type="password" name="password" required>
+            </div>
+            <button type="submit">Войти</button>
+        </form>
+        <a href="/" class="back-link">← На главную</a>
+    </div>
+{% endblock %}
